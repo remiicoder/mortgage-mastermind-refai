@@ -1,0 +1,77 @@
+@font-face {
+  font-family: Nunito;
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url("/fonts/nunito-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Nunito Fallback";
+  src: local("Arial"), local("Helvetica"), local("Liberation Sans");
+  ascent-override: 99.39%;
+  descent-override: 34.7%;
+  line-gap-override: 0%;
+  size-adjust: 101.72%;
+}
+
+:root {
+  --color-bg: #eef1f6;
+  --color-panel: #ffffff;
+  --color-raised: #f1f4f9;
+  --color-line: #dbe1ea;
+  --color-hair: rgba(27, 37, 64, 0.08);
+  --color-ink: #0b0c0e;
+  --color-text: #1b2333;
+  --color-sub: #3d4757;
+  --color-muted: #5d6778;
+
+  --color-cyan: #00c3e3;
+  --color-gold: #ffcc33;
+  --color-red: #ff4554;
+  --color-green: #3ddc84;
+  --color-purple: #a78bfa;
+  --color-teal: #0d9488;
+
+  --color-cyan-deep: #0a6e86;
+  --color-gold-deep: #8a5a00;
+  --color-red-deep: #c81e2e;
+  --color-green-deep: #0b6b34;
+  --color-purple-deep: #6d4fe0;
+  --color-teal-deep: #0f766e;
+
+  --color-gold-edge: #b88a00;
+  --color-cyan-edge: #0086a0;
+  --color-launch: radial-gradient(circle at 10% 0%, rgba(255, 69, 84, 0.4) 0%, transparent 45%),
+    radial-gradient(circle at 100% 100%, #7c3aed 0%, transparent 55%),
+    linear-gradient(160deg, #2a1240 0%, #0b1026 100%);
+  --gradient-hot: linear-gradient(180deg, #e05a0c, #b93a0b);
+
+  --font-heading: Nunito, "Nunito Fallback", system-ui, sans-serif;
+  --font-body: Nunito, "Nunito Fallback", system-ui, sans-serif;
+
+  --text-h1: clamp(1.65rem, 0.7rem + 3.6vw, 3.35rem);
+  --text-h2: clamp(1.6rem, 1rem + 1.6vw, 2.25rem);
+  --text-sub: clamp(1.0625rem, 0.6vw + 0.95rem, 1.25rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 2.5rem;
+  --space-6: 3rem;
+  --space-7: 3.5rem;
+  --space-8: 4rem;
+
+  --radius: 24px;
+  --radius-panel: 28px;
+  --radius-input: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 12px 32px -16px rgba(30, 41, 59, 0.16);
+  --shadow-pop: 0 24px 60px -24px rgba(30, 41, 59, 0.35);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --content-max: 1120px;
+
+  color-scheme: light;
+}
