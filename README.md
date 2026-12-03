@@ -78,4 +78,4 @@ Connect this repo to Vercel and use the Vite preset. Build command `npm run buil
 
 Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, the Refai logo, favicon and the portal tablet all come from the ebook funnel. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
 
-This page puts the form in the hero instead of a modal, because it has to sit above the fold on a phone. Later buttons scroll back to that form. A sticky "Get Free Access" bar shows on small screens once the form has scrolled away. The mini calculator is new, and its maths lives in `src/lib/calculator.js`.
+This page puts the form in the hero instead of a modal, because it has to sit above the fold on a phone. Later buttons scroll back to that form. A sticky "Get Free Access" bar shows on small screens once the form has scrolled away.

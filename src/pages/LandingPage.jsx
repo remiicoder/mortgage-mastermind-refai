@@ -5,7 +5,6 @@ import Button from '../components/Button.jsx';
 import FaqList from '../components/FaqList.jsx';
 import FeatureIcon from '../components/Icons.jsx';
 import Highlight from '../components/Highlight.jsx';
-import MiniCalculator from '../components/MiniCalculator.jsx';
 import OptInForm from '../components/OptInForm.jsx';
 import StickyCta from '../components/StickyCta.jsx';
 import WelcomeVisual from '../components/WelcomeVisual.jsx';
@@ -87,13 +86,6 @@ export default function LandingPage() {
           <div className={styles.centerCta}>
             <ScrollCta>{LANDING.features.cta}</ScrollCta>
           </div>
-        </section>
-
-        <section className={`shell ${styles.section}`} aria-labelledby="calculator-heading">
-          <div className={styles.sectionHead}>
-            <h2 id="calculator-heading">{LANDING.calculator.heading}</h2>
-          </div>
-          <MiniCalculator />
         </section>
 
         <section className={`shell ${styles.section}`} aria-labelledby="steps-heading">
