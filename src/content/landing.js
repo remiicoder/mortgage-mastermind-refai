@@ -31,6 +31,8 @@ export const LANDING = {
     },
   },
   hero: {
+    // Scarcity claims must be true under Australian Consumer Law; edit or remove if spots are not actually capped.
+    scarcity: 'Limited founding member spots',
     eyebrow: 'FREE MEMBERSHIP · FOR AUSTRALIAN HOMEOWNERS',
     headline: 'Pay Off Your Mortgage Years Sooner — Without Earning a Dollar More',
     headlineHighlight: 'Years Sooner',

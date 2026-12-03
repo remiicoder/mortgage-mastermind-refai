@@ -42,7 +42,13 @@ export default function LandingPage() {
       <SiteHeader onLogin={openForm} />
       <main id="main">
         <section className={`shell ${styles.hero}`} aria-labelledby="hero-heading">
-          <p className={`badge ${styles.eyebrow}`}>{LANDING.hero.eyebrow}</p>
+          <div className={styles.badgeRow}>
+            <p className={`badge ${styles.scarcity}`}>
+              <span className={styles.pulse} aria-hidden="true" />
+              {LANDING.hero.scarcity}
+            </p>
+            <p className={`badge ${styles.eyebrow}`}>{LANDING.hero.eyebrow}</p>
+          </div>
           <h1 id="hero-heading" className={styles.headline}>
             <Highlight text={LANDING.hero.headline} phrase={LANDING.hero.headlineHighlight} />
           </h1>
