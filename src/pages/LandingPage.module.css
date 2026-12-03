@@ -212,6 +212,17 @@
   height: 24px;
 }
 
+.cardImage {
+  width: calc(100% + 2 * var(--space-3));
+  max-width: none;
+  height: auto;
+  aspect-ratio: 286 / 163;
+  object-fit: cover;
+  object-position: left bottom;
+  margin: calc(-1 * var(--space-3)) calc(-1 * var(--space-3)) var(--space-2);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
 .card h3 {
   margin-bottom: 0.35rem;
   font-size: 1.125rem;

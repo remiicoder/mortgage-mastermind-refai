@@ -83,9 +83,21 @@ export default function LandingPage() {
           <ul className={styles.grid}>
             {LANDING.features.items.map((feature) => (
               <li key={feature.title} className={styles.card} data-tone={feature.tone}>
-                <span className={styles.iconWrap} aria-hidden="true">
-                  <FeatureIcon name={feature.icon} className={styles.icon} />
-                </span>
+                {feature.image ? (
+                  <img
+                    className={styles.cardImage}
+                    src={feature.image}
+                    alt=""
+                    width="286"
+                    height="163"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ) : (
+                  <span className={styles.iconWrap} aria-hidden="true">
+                    <FeatureIcon name={feature.icon} className={styles.icon} />
+                  </span>
+                )}
                 <h3>{feature.title}</h3>
                 <p>{feature.text}</p>
               </li>
