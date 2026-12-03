@@ -48,7 +48,7 @@ export default function LandingPage() {
           </h1>
           <p className={styles.sub}>{LANDING.hero.subheadline}</p>
           <div id="hero-cta" className={styles.ctaBlock}>
-            <FormCta onClick={openForm}>{LANDING.form.submit}</FormCta>
+            <FormCta onClick={openForm}>{LANDING.hero.cta}</FormCta>
             <p className={styles.micro}>
               <LockIcon />
               <span>{LANDING.form.micro}</span>

@@ -34,6 +34,7 @@ export const LANDING = {
     eyebrow: 'FREE MEMBERSHIP · FOR AUSTRALIAN HOMEOWNERS',
     headline: 'Pay Off Your Mortgage Years Sooner — Without Earning a Dollar More',
     headlineHighlight: 'Years Sooner',
+    cta: 'Join The Mortgage Reduction Mastermind',
     subheadline:
       'Join the Mortgage Accelerator Mastermind: a free online portal with the tools, training and community everyday homeowners use to cut interest, take control of their budget and own their home sooner.',
     trust: 'Free forever · Australian broker-led · Monthly live Q&A',
