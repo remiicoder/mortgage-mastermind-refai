@@ -170,21 +170,22 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 56px;
+  padding-block: var(--space-1);
 }
 
+/* The stacked wordmark needs more height than a single-line logo to stay legible. */
 .site-logo {
-  height: 30px;
+  height: 60px;
   width: auto;
 }
 
 @media (min-width: 768px) {
   .site-header-inner {
-    min-height: 80px;
+    padding-block: var(--space-2);
   }
 
   .site-logo {
-    height: 36px;
+    height: 80px;
   }
 }
 

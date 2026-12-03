@@ -10,10 +10,10 @@ export const LANDING = {
   },
   assets: {
     logo: {
-      src: '/refai-logo.webp',
-      alt: 'Refai',
-      width: 327,
-      height: 72,
+      src: '/mastermind-logo.webp',
+      alt: 'Mortgage Reduction Mastermind by Refai',
+      width: 377,
+      height: 240,
     },
     portal: {
       src: '/portal-dashboard.webp',

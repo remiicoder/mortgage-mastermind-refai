@@ -76,6 +76,6 @@ Connect this repo to Vercel and use the Vite preset. Build command `npm run buil
 
 ## Design carried over from the ebook funnel
 
-Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, the Refai logo and favicon all come from the ebook funnel. The hero image is a screenshot of the Mastermind portal dashboard in place of the ebook funnel's app tablet. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
+Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, and the favicon come from the ebook funnel. The header logo is the Mortgage Reduction Mastermind by Refai wordmark (`public/mastermind-logo.webp`). The hero image is a screenshot of the Mastermind portal dashboard in place of the ebook funnel's app tablet. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
 
 Like the ebook funnel, the opt-in form lives in a pop-up (`src/components/LeadModal.jsx`, a native `<dialog>`). The hero button, every later call-to-action and the sticky "Get Free Access" bar open it. The sticky bar shows on small screens once the hero button has scrolled away. Pop-up copy is under `modal` in `src/content/landing.js`.
