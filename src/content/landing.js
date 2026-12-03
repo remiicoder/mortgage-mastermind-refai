@@ -143,15 +143,15 @@ export const LANDING = {
     items: [
       {
         title: 'Join free.',
-        text: 'Enter your name and email above — it takes 30 seconds.',
+        text: 'Get instant access. Enter your name, email and phone number, then verify your account.',
       },
       {
-        title: 'Check your mortgage health.',
-        text: 'Log in, run the Mortgage Health Check and see where you stand today.',
+        title: 'Discover new strategies.',
+        text: 'Get inspiration and ideas for strategies that could help you pay off your mortgage faster.',
       },
       {
-        title: 'Start accelerating.',
-        text: 'Use the calculators, follow the training and join the community to build your personal payoff plan.',
+        title: 'Ask your broker.',
+        text: "Take what you've learned to your broker or financial adviser and see whether it suits your situation.",
       },
     ],
   },
