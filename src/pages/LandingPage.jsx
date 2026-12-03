@@ -1,19 +1,19 @@
+import { useRef } from 'react';
 import { LANDING } from '../content/landing.js';
 import { publishedTestimonials, testimonials } from '../content/testimonials.js';
-import { scrollToForm } from '../lib/scrollToForm.js';
 import Button from '../components/Button.jsx';
 import FaqList from '../components/FaqList.jsx';
-import FeatureIcon from '../components/Icons.jsx';
+import FeatureIcon, { LockIcon } from '../components/Icons.jsx';
 import Highlight from '../components/Highlight.jsx';
-import OptInForm from '../components/OptInForm.jsx';
+import LeadModal from '../components/LeadModal.jsx';
 import StickyCta from '../components/StickyCta.jsx';
 import WelcomeVisual from '../components/WelcomeVisual.jsx';
 import { SiteFooter, SiteHeader } from '../components/SiteChrome.jsx';
 import styles from './LandingPage.module.css';
 
-function ScrollCta({ children }) {
+function FormCta({ onClick, children }) {
   return (
-    <Button href="#opt-in" onClick={scrollToForm}>
+    <Button onClick={onClick} aria-haspopup="dialog">
       {children}
     </Button>
   );
@@ -21,6 +21,8 @@ function ScrollCta({ children }) {
 
 export default function LandingPage() {
   const quotes = publishedTestimonials(testimonials);
+  const modalRef = useRef(null);
+  const openForm = () => modalRef.current?.open();
 
   return (
     <div className={`page ${styles.page}`}>
@@ -34,8 +36,12 @@ export default function LandingPage() {
             <Highlight text={LANDING.hero.headline} phrase={LANDING.hero.headlineHighlight} />
           </h1>
           <p className={styles.sub}>{LANDING.hero.subheadline}</p>
-          <div className={styles.formBlock}>
-            <OptInForm />
+          <div id="hero-cta" className={styles.ctaBlock}>
+            <FormCta onClick={openForm}>{LANDING.form.submit}</FormCta>
+            <p className={styles.micro}>
+              <LockIcon />
+              <span>{LANDING.form.micro}</span>
+            </p>
             <p className={styles.trust}>{LANDING.hero.trust}</p>
           </div>
           <WelcomeVisual />
@@ -86,7 +92,7 @@ export default function LandingPage() {
             ))}
           </ul>
           <div className={styles.centerCta}>
-            <ScrollCta>{LANDING.features.cta}</ScrollCta>
+            <FormCta onClick={openForm}>{LANDING.features.cta}</FormCta>
           </div>
         </section>
 
@@ -180,7 +186,7 @@ export default function LandingPage() {
               <Highlight text={LANDING.finalCta.heading} phrase={LANDING.finalCta.headingHighlight} />
             </h2>
             <p>{LANDING.finalCta.text}</p>
-            <ScrollCta>{LANDING.finalCta.cta}</ScrollCta>
+            <FormCta onClick={openForm}>{LANDING.finalCta.cta}</FormCta>
             <p className={styles.ps}>
               <strong>{LANDING.finalCta.psLead}</strong> {LANDING.finalCta.ps}
             </p>
@@ -188,7 +194,8 @@ export default function LandingPage() {
         </section>
       </main>
       <SiteFooter />
-      <StickyCta />
+      <StickyCta onOpen={openForm} />
+      <LeadModal ref={modalRef} />
     </div>
   );
 }

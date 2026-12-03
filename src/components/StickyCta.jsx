@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { LANDING } from '../content/landing.js';
-import { scrollToForm } from '../lib/scrollToForm.js';
 import Button from './Button.jsx';
 import styles from './StickyCta.module.css';
 
-export default function StickyCta() {
+export default function StickyCta({ onOpen }) {
   const [mobile, setMobile] = useState(false);
   const [visible, setVisible] = useState(false);
 
@@ -17,10 +16,10 @@ export default function StickyCta() {
   }, []);
 
   useEffect(() => {
-    const form = document.getElementById('opt-in');
-    if (!form || typeof IntersectionObserver === 'undefined') return undefined;
+    const heroCta = document.getElementById('hero-cta');
+    if (!heroCta || typeof IntersectionObserver === 'undefined') return undefined;
     const observer = new IntersectionObserver(([entry]) => setVisible(!entry.isIntersecting), { threshold: 0.2 });
-    observer.observe(form);
+    observer.observe(heroCta);
     return () => observer.disconnect();
   }, []);
 
@@ -28,7 +27,7 @@ export default function StickyCta() {
 
   return (
     <div className={styles.bar}>
-      <Button href="#opt-in" block onClick={scrollToForm}>
+      <Button block onClick={onOpen} aria-haspopup="dialog">
         {LANDING.stickyCta}
       </Button>
     </div>

@@ -78,4 +78,4 @@ Connect this repo to Vercel and use the Vite preset. Build command `npm run buil
 
 Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, the Refai logo, favicon and the portal tablet all come from the ebook funnel. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
 
-This page puts the form in the hero instead of a modal, because it has to sit above the fold on a phone. Later buttons scroll back to that form. A sticky "Get Free Access" bar shows on small screens once the form has scrolled away.
+Like the ebook funnel, the opt-in form lives in a pop-up (`src/components/LeadModal.jsx`, a native `<dialog>`). The hero button, every later call-to-action and the sticky "Get Free Access" bar open it. The sticky bar shows on small screens once the hero button has scrolled away. Pop-up copy is under `modal` in `src/content/landing.js`.

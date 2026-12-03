@@ -32,6 +32,12 @@ export const LANDING = {
       'Join the Mortgage Accelerator Mastermind: a free online portal with the tools, training and community everyday homeowners use to cut interest, take control of their budget and own their home sooner.',
     trust: 'Free forever · Australian broker-led · Monthly live Q&A',
   },
+  modal: {
+    eyebrow: 'Free membership',
+    heading: 'Get your free Mastermind access',
+    subtext: "Enter your details and we'll email your login details straight to your inbox.",
+    closeLabel: 'Close',
+  },
   form: {
     firstNameLabel: 'First name',
     emailLabel: 'Email',
