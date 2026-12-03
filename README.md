@@ -50,7 +50,7 @@ Tracking follows the ebook funnel. Events are pushed to `window.dataLayer`:
 | Lead endpoint and tracking IDs | `.env.local` / Vercel env |
 | Welcome video | `welcomeVideo` in `src/config/site.js` |
 
-Set `welcomeVideo.provider` to `youtube` or `vimeo` and paste the id (and a Vimeo privacy `hash` if the video has one). Until then, the hero shows the portal tablet image. The iframe loads only after play.
+Set `welcomeVideo.provider` to `youtube` or `vimeo` and paste the id (and a Vimeo privacy `hash` if the video has one). Until then, the hero shows the portal dashboard image (`public/portal-dashboard.webp`, with a 640px `-sm` version for phones). The iframe loads only after play.
 
 The testimonials section hides itself while every quote, name or suburb still contains a `[placeholder]`, or the list is empty. Replace the three entries with real member words. Do not leave invented quotes in that file.
 
@@ -76,6 +76,6 @@ Connect this repo to Vercel and use the Vite preset. Build command `npm run buil
 
 ## Design carried over from the ebook funnel
 
-Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, the Refai logo, favicon and the portal tablet all come from the ebook funnel. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
+Colours, Nunito, gold pill buttons, cyan badges, card radius and shadow, the launch-panel gradient, the Refai logo and favicon all come from the ebook funnel. The hero image is a screenshot of the Mastermind portal dashboard in place of the ebook funnel's app tablet. The opt-in posts JSON to a webhook, keeps UTM parameters, uses a honeypot, and pushes `lead_submitted` to `dataLayer`.
 
 Like the ebook funnel, the opt-in form lives in a pop-up (`src/components/LeadModal.jsx`, a native `<dialog>`). The hero button, every later call-to-action and the sticky "Get Free Access" bar open it. The sticky bar shows on small screens once the hero button has scrolled away. Pop-up copy is under `modal` in `src/content/landing.js`.

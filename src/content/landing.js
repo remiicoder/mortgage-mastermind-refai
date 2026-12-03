@@ -16,12 +16,12 @@ export const LANDING = {
       height: 72,
     },
     portal: {
-      src: '/app-tablet.webp',
-      srcSet: '/app-tablet-sm.webp 420w, /app-tablet.webp 640w',
-      sizes: '(min-width: 1024px) 340px, 240px',
-      alt: 'The Mortgage Accelerator app on a tablet, showing My Budget, My Goals, My Strategy, My Progress and your next steps',
-      width: 640,
-      height: 831,
+      src: '/portal-dashboard.webp',
+      srcSet: '/portal-dashboard-sm.webp 640w, /portal-dashboard.webp 1024w',
+      sizes: '(min-width: 1120px) 960px, calc(100vw - 5rem)',
+      alt: 'The Mortgage Reduction Mastermind portal dashboard, with cards for the community, budgeting tools, mortgage and retirement calculators, health check, video training, resource library and live broker Q&A calls',
+      width: 1024,
+      height: 655,
     },
   },
   hero: {
