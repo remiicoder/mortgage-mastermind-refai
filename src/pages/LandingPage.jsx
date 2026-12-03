@@ -88,8 +88,8 @@ export default function LandingPage() {
                     className={styles.cardImage}
                     src={feature.image}
                     alt=""
-                    width="286"
-                    height="163"
+                    width="298"
+                    height="149"
                     loading="lazy"
                     decoding="async"
                   />
