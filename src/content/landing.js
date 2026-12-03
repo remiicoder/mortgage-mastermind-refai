@@ -31,8 +31,8 @@ export const LANDING = {
     },
   },
   hero: {
-    // Scarcity claims must be true under Australian Consumer Law; edit or remove if spots are not actually capped.
-    scarcity: 'Limited founding member spots',
+    // Scarcity claims must be true under Australian Consumer Law; remove this once the offer is no longer time-limited.
+    scarcity: 'Limited time only',
     eyebrow: 'FREE MEMBERSHIP · FOR AUSTRALIAN HOMEOWNERS',
     headline: 'Join the Mastermind: Discover Strategies That Could Help You Pay Off Your Mortgage Sooner',
     headlineHighlight: 'Pay Off Your Mortgage Sooner',
