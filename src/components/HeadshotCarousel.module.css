@@ -1,18 +1,21 @@
 .carousel {
-  --size: 132px;
   --gap: 16px;
   --ring: 5px;
+  /* Three whole circles; they shrink together when the card is too narrow for 132px. */
+  --size: min(132px, (100cqi - var(--gap) * 2 - var(--ring) * 2) / 3);
 
+  container-type: inline-size;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.75rem;
 }
 
-/* One full circle in the centre plus half of each neighbour. */
+/* The centre circle plus a whole circle either side. */
 .viewport {
   position: relative;
-  width: calc(var(--size) * 2 + var(--gap) * 2);
+  width: calc(var(--size) * 3 + var(--gap) * 2 + var(--ring) * 2);
   height: calc(var(--size) + var(--ring) * 2);
   overflow: hidden;
   touch-action: pan-y;
