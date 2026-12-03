@@ -314,19 +314,6 @@
   gap: var(--space-3);
 }
 
-.portrait {
-  display: grid;
-  place-items: center;
-  width: 132px;
-  height: 132px;
-  border: 2px dashed var(--color-line);
-  border-radius: 50%;
-  background: var(--color-raised);
-  color: var(--color-muted);
-  font-size: 0.875rem;
-  font-weight: 900;
-}
-
 .badges {
   display: flex;
   flex-wrap: wrap;

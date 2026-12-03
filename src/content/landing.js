@@ -175,7 +175,12 @@ export const LANDING = {
   },
   host: {
     heading: "Who's Behind the Mastermind?",
-    photoLabel: '[Photo]',
+    carouselLabel: 'Team photos',
+    // AI-generated placeholder headshots. Replace with real team photos before launch.
+    photos: [1, 2, 3, 4, 5, 6, 7].map((n) => ({
+      src: `/team/headshot-${n}.webp`,
+      alt: `Team member photo ${n} (placeholder)`,
+    })),
     paragraphs: [
       "Hi, I'm [Name], founder of [Business Name] and a mortgage broker with [X] years' experience helping Australian families buy, refinance and pay off their homes.",
       'After watching too many hardworking clients stay stuck on the 30-year treadmill, I created the Mortgage Accelerator Mastermind to give everyone — not just my clients — the tools and know-how to take back control of their mortgage.',
