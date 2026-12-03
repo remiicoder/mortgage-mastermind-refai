@@ -75,6 +75,20 @@ export default function FeatureIcon({ name, className }) {
   );
 }
 
+export function PhoneIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <path
+        d="M6.6 3.5h-2a1.5 1.5 0 0 0-1.5 1.6 16.5 16.5 0 0 0 15.8 15.8 1.5 1.5 0 0 0 1.6-1.5v-2a1.5 1.5 0 0 0-1.2-1.5l-3.1-.7a1.5 1.5 0 0 0-1.4.4l-1.3 1.3a12 12 0 0 1-5.2-5.2l1.3-1.3a1.5 1.5 0 0 0 .4-1.4L8.1 4.7a1.5 1.5 0 0 0-1.5-1.2z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export function LockIcon() {
   return (
     <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">

@@ -1,4 +1,5 @@
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { LANDING } from '../content/landing.js';
 import { publishedTestimonials, testimonials } from '../content/testimonials.js';
 import Button from '../components/Button.jsx';
@@ -24,12 +25,21 @@ export default function LandingPage() {
   const quotes = publishedTestimonials(testimonials);
   const modalRef = useRef(null);
   const openForm = () => modalRef.current?.open();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const openSignup = Boolean(location.state?.openSignup);
+
+  useEffect(() => {
+    if (!openSignup) return;
+    modalRef.current?.open();
+    navigate(location.pathname + location.search, { replace: true, state: null });
+  }, [openSignup, navigate, location.pathname, location.search]);
 
   return (
     <div className={`page ${styles.page}`}>
       <title>{LANDING.meta.title}</title>
       <meta name="description" content={LANDING.meta.description} />
-      <SiteHeader />
+      <SiteHeader onLogin={openForm} />
       <main id="main">
         <section className={`shell ${styles.hero}`} aria-labelledby="hero-heading">
           <p className={`badge ${styles.eyebrow}`}>{LANDING.hero.eyebrow}</p>

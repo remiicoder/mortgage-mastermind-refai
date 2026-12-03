@@ -169,8 +169,97 @@ a:hover {
 .site-header-inner {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   padding-block: var(--space-1);
+}
+
+.site-logo-link {
+  flex-shrink: 0;
+}
+
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-phone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-weight: 900;
+  font-size: 0.8125rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-phone svg {
+  color: var(--color-cyan-deep);
+}
+
+.site-phone:hover {
+  color: var(--color-cyan-deep);
+}
+
+.site-login {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--color-cyan-deep);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-cyan-deep);
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 900;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.site-login:hover {
+  background: var(--color-cyan-deep);
+  color: #fff;
+}
+
+/* Small phones: the number collapses to a tappable icon; the link keeps its accessible name. */
+@media (max-width: 369px) {
+  .site-phone-number {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .site-phone {
+    border: 2px solid var(--color-line);
+  }
+}
+
+@media (min-width: 768px) {
+  .site-header-actions {
+    gap: 1.25rem;
+  }
+
+  .site-phone {
+    font-size: 1rem;
+  }
+
+  .site-login {
+    padding-inline: 1.25rem;
+    font-size: 0.9375rem;
+  }
 }
 
 /* The stacked wordmark needs more height than a single-line logo to stay legible. */

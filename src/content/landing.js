@@ -2,6 +2,12 @@ export const LANDING = {
   brand: 'Refai',
   skipLink: 'Skip to content',
   stickyCta: 'Get Free Access',
+  header: {
+    login: 'Member login',
+    phone: '1300 623 590',
+    phoneHref: 'tel:+611300623590',
+    phoneLabel: 'Call us on 1300 623 590',
+  },
   meta: {
     title: 'Mortgage Accelerator Mastermind | Free Mortgage Reduction Portal',
     description:
