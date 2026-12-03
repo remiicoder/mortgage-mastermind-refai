@@ -4,6 +4,7 @@ import { publishedTestimonials, testimonials } from '../content/testimonials.js'
 import Button from '../components/Button.jsx';
 import FaqList from '../components/FaqList.jsx';
 import FeatureIcon, { LockIcon } from '../components/Icons.jsx';
+import HeadshotCarousel from '../components/HeadshotCarousel.jsx';
 import Highlight from '../components/Highlight.jsx';
 import LeadModal from '../components/LeadModal.jsx';
 import StickyCta from '../components/StickyCta.jsx';
@@ -138,9 +139,7 @@ export default function LandingPage() {
 
         <section className={`shell ${styles.section}`} aria-labelledby="host-heading">
           <div className={styles.host}>
-            <div className={styles.portrait} aria-hidden="true">
-              {LANDING.host.photoLabel}
-            </div>
+            <HeadshotCarousel photos={LANDING.host.photos} label={LANDING.host.carouselLabel} />
             <div>
               <h2 id="host-heading">{LANDING.host.heading}</h2>
               {LANDING.host.paragraphs.map((paragraph) => (

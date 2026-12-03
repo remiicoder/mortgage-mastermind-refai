@@ -63,7 +63,7 @@ Connect this repo to Vercel and use the Vite preset. Build command `npm run buil
 - `[Name]` — host first name, in the host section
 - `[Business Name]` — host bio, footer disclaimer and copyright
 - `[X]` — years of experience
-- `[Photo]` — replace the dashed portrait
+- Team photos — the seven headshots in the "Who's Behind the Mastermind?" slider are AI-generated placeholders, not real people. Replace `public/team/headshot-1.webp` to `headshot-7.webp` (square, at least 264px) and their `alt` text under `host.photos` in `src/content/landing.js`
 - `MFAA` and `FBAA` — credential badges in `src/content/landing.js`
 - `[Testimonial quote]`, `[First name]`, `[Suburb]` — three rows in `src/content/testimonials.js`
 - `[DATE]` — next live broker Q&A, on `/thank-you`
