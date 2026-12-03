@@ -34,8 +34,8 @@ export const LANDING = {
     // Scarcity claims must be true under Australian Consumer Law; edit or remove if spots are not actually capped.
     scarcity: 'Limited founding member spots',
     eyebrow: 'FREE MEMBERSHIP · FOR AUSTRALIAN HOMEOWNERS',
-    headline: 'Pay Off Your Mortgage Years Sooner — Without Earning a Dollar More',
-    headlineHighlight: 'Years Sooner',
+    headline: 'Join the Mastermind: Discover Strategies That Could Help You Pay Off Your Mortgage Sooner',
+    headlineHighlight: 'Pay Off Your Mortgage Sooner',
     cta: 'Join The Mortgage Reduction Mastermind',
     subheadline:
       'Join the Mortgage Reduction Mastermind: a free online portal with the tools, training and community everyday homeowners use to cut interest, take control of their budget and own their home sooner.',
