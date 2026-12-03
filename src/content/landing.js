@@ -9,10 +9,10 @@ export const LANDING = {
     phoneLabel: 'Call us on 1300 623 590',
   },
   meta: {
-    title: 'Mortgage Accelerator Mastermind | Free Mortgage Reduction Portal',
+    title: 'Mortgage Reduction Mastermind | Free Portal for Australian Homeowners',
     description:
-      'Join the free Mortgage Accelerator Mastermind for Australian homeowners. Get calculators, training and a community to cut interest and own your home sooner.',
-    ogAlt: 'Mortgage Accelerator Mastermind, a free mortgage reduction portal for Australian homeowners',
+      'Join the free Mortgage Reduction Mastermind for Australian homeowners. Get calculators, training and a community to cut interest and own your home sooner.',
+    ogAlt: 'Mortgage Reduction Mastermind, a free portal to help Australian homeowners pay off their mortgage sooner',
   },
   assets: {
     logo: {
@@ -38,7 +38,7 @@ export const LANDING = {
     headlineHighlight: 'Years Sooner',
     cta: 'Join The Mortgage Reduction Mastermind',
     subheadline:
-      'Join the Mortgage Accelerator Mastermind: a free online portal with the tools, training and community everyday homeowners use to cut interest, take control of their budget and own their home sooner.',
+      'Join the Mortgage Reduction Mastermind: a free online portal with the tools, training and community everyday homeowners use to cut interest, take control of their budget and own their home sooner.',
     trust: 'Free forever · Australian broker-led · Monthly live Q&A',
   },
   modal: {
@@ -192,7 +192,7 @@ export const LANDING = {
     })),
     paragraphs: [
       "Hi, I'm [Name], founder of [Business Name] and a mortgage broker with [X] years' experience helping Australian families buy, refinance and pay off their homes.",
-      'After watching too many hardworking clients stay stuck on the 30-year treadmill, I created the Mortgage Accelerator Mastermind to give everyone — not just my clients — the tools and know-how to take back control of their mortgage.',
+      'After watching too many hardworking clients stay stuck on the 30-year treadmill, I created the Mortgage Reduction Mastermind to give everyone — not just my clients — the tools and know-how to take back control of their mortgage.',
     ],
     badges: ['MFAA', 'FBAA'],
   },
@@ -230,21 +230,21 @@ export const LANDING = {
   finalCta: {
     heading: "Your Mortgage Doesn't Have to Take 30 Years",
     headingHighlight: '30 Years',
-    text: 'Every month you wait is another month of interest paid to the bank. Join the Mortgage Accelerator Mastermind today and start building your plan to become mortgage-free sooner.',
+    text: 'Every month you wait is another month of interest paid to the bank. Join the Mortgage Reduction Mastermind today and start building your plan to become mortgage-free sooner.',
     cta: "Join the Mastermind — It's Free →",
     psLead: 'P.S.',
     ps: "It costs nothing to join, and the Mortgage Health Check alone could show you savings you didn't know were there. Grab your free access now — your future self will thank you.",
   },
   footer: {
     disclaimer:
-      'The information in the Mortgage Accelerator Mastermind is general in nature and does not take into account your objectives, financial situation or needs. Consider whether it is appropriate for you and seek personal advice before making any financial decision. Calculator results are estimates only. [Business Name] [Australian Credit Licence / Credit Representative number].',
+      'The information in the Mortgage Reduction Mastermind is general in nature and does not take into account your objectives, financial situation or needs. Consider whether it is appropriate for you and seek personal advice before making any financial decision. Calculator results are estimates only. [Business Name] [Australian Credit Licence / Credit Representative number].',
     privacy: 'Privacy Policy',
     terms: 'Terms',
     copyright: '© [Year] [Business Name]',
   },
   thankYou: {
-    title: "You're In! Check Your Inbox | Mortgage Accelerator Mastermind",
-    description: 'Your Mortgage Accelerator Mastermind login details are on their way.',
+    title: "You're In! Check Your Inbox | Mortgage Reduction Mastermind",
+    description: 'Your Mortgage Reduction Mastermind login details are on their way.',
     heading: "You're In! Check Your Inbox",
     steps: [
       'Check your email for login details.',
@@ -253,8 +253,8 @@ export const LANDING = {
     ],
   },
   privacy: {
-    title: 'Privacy Policy | Mortgage Accelerator Mastermind',
-    description: 'Placeholder privacy policy for the Mortgage Accelerator Mastermind.',
+    title: 'Privacy Policy | Mortgage Reduction Mastermind',
+    description: 'Placeholder privacy policy for the Mortgage Reduction Mastermind.',
     heading: 'Privacy Policy',
     paragraphs: [
       'This is a placeholder Privacy Policy for [Business Name]. Replace it with your real policy before you publish the Mastermind.',
@@ -262,12 +262,12 @@ export const LANDING = {
     ],
   },
   terms: {
-    title: 'Terms | Mortgage Accelerator Mastermind',
-    description: 'Placeholder terms for the Mortgage Accelerator Mastermind.',
+    title: 'Terms | Mortgage Reduction Mastermind',
+    description: 'Placeholder terms for the Mortgage Reduction Mastermind.',
     heading: 'Terms',
     paragraphs: [
       'These are placeholder terms for [Business Name]. Replace them with your real terms before you publish the Mastermind.',
-      'The published terms should cover membership of the free Mortgage Accelerator Mastermind, acceptable use of the portal, and the general-information nature of the education and calculators.',
+      'The published terms should cover membership of the free Mortgage Reduction Mastermind, acceptable use of the portal, and the general-information nature of the education and calculators.',
     ],
   },
 };

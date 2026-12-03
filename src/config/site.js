@@ -15,6 +15,6 @@ export const SITE = {
     provider: '',
     id: '',
     hash: '',
-    title: 'Mortgage Accelerator Mastermind welcome video',
+    title: 'Mortgage Reduction Mastermind welcome video',
   },
 };

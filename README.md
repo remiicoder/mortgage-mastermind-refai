@@ -1,6 +1,6 @@
-# Mortgage Accelerator Mastermind
+# Mortgage Reduction Mastermind
 
-Lead-capture page for the free Mortgage Accelerator Mastermind. It uses the same stack and visual language as [ebook-funnel-refai](https://github.com/remiicoder/ebook-funnel-refai): React 19, React Router 7, Vite, and plain CSS (global tokens plus one CSS module per component). No UI library. Host it on Vercel, the same way as the ebook funnel.
+Lead-capture page for the free Mortgage Reduction Mastermind. It uses the same stack and visual language as [ebook-funnel-refai](https://github.com/remiicoder/ebook-funnel-refai): React 19, React Router 7, Vite, and plain CSS (global tokens plus one CSS module per component). No UI library. Host it on Vercel, the same way as the ebook funnel.
 
 Node 20.19+ or 22+ is required (Vite 7). This repo includes `.nvmrc` set to 22.
 
