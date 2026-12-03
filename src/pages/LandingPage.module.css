@@ -11,15 +11,14 @@
 .hero {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 0.75rem;
   padding-block: 0.25rem var(--space-5);
-}
-
-.eyebrow {
-  align-self: flex-start;
+  text-align: center;
 }
 
 .headline {
+  max-width: 22ch;
   font-size: 1.65rem;
   line-height: 1.02;
   letter-spacing: -0.03em;
@@ -27,10 +26,19 @@
 }
 
 .sub {
+  max-width: 44rem;
   color: var(--color-sub);
   font-size: 1rem;
   line-height: 1.45;
   text-wrap: pretty;
+}
+
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: min(100%, 30rem);
+  text-align: left;
 }
 
 .trust {
@@ -38,6 +46,7 @@
   font-size: 0.875rem;
   font-weight: 800;
   line-height: 1.4;
+  text-align: center;
 }
 
 .section {
@@ -47,9 +56,11 @@
 .sectionHead {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 0.6rem;
-  max-width: 40rem;
-  margin-bottom: var(--space-4);
+  max-width: 44rem;
+  margin: 0 auto var(--space-4);
+  text-align: center;
 }
 
 .sectionHead h2,
@@ -75,14 +86,19 @@
 .copy {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: var(--space-3);
   max-width: 46rem;
+  margin-inline: auto;
+  text-align: center;
 }
 
 .pains {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
+  max-width: 40rem;
+  text-align: left;
 }
 
 .pains li {
@@ -133,6 +149,7 @@
   --tone: var(--color-cyan);
   --tone-deep: var(--color-cyan-deep);
   padding: var(--space-3);
+  text-align: center;
 }
 
 .card[data-tone='green'] {
@@ -165,7 +182,7 @@
   place-items: center;
   width: 48px;
   height: 48px;
-  margin-bottom: var(--space-2);
+  margin: 0 auto var(--space-2);
   border-radius: 16px;
   background: color-mix(in srgb, var(--tone) 18%, white);
   color: var(--tone-deep);
@@ -204,6 +221,13 @@
 .panel,
 .host {
   padding: var(--space-3);
+  text-align: center;
+}
+
+.panel,
+.host {
+  max-width: 46rem;
+  margin-inline: auto;
 }
 
 .stepNum {
@@ -211,7 +235,7 @@
   place-items: center;
   width: 36px;
   height: 36px;
-  margin-bottom: var(--space-2);
+  margin: 0 auto var(--space-2);
   border-radius: 50%;
   background: var(--color-cyan);
   color: var(--color-ink);
@@ -227,7 +251,10 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  margin-top: var(--space-3);
+  width: fit-content;
+  max-width: 100%;
+  margin: var(--space-3) auto 0;
+  text-align: left;
 }
 
 .checks li {
@@ -254,6 +281,7 @@
 
 .host {
   display: grid;
+  justify-items: center;
   gap: var(--space-3);
 }
 
@@ -273,6 +301,7 @@
 .badges {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
   margin-top: var(--space-3);
 }
@@ -282,11 +311,13 @@
   flex-direction: column;
   gap: var(--space-2);
   padding: var(--space-3);
+  text-align: center;
 }
 
 .quote footer {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 0.75rem;
   margin-top: auto;
 }
@@ -308,7 +339,8 @@
 .close {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   gap: var(--space-3);
   padding: var(--space-4) var(--space-3);
   border-radius: 32px;
@@ -359,36 +391,26 @@
     grid-template-columns: 1fr 1fr;
   }
 
-  .host {
-    grid-template-columns: auto 1fr;
-    align-items: center;
-    gap: var(--space-4);
+  .formBlock {
+    margin-top: var(--space-2);
+    padding: var(--space-4);
+    border-radius: var(--radius-panel);
+    background: var(--color-panel);
+    box-shadow: 0 0 0 1px var(--color-hair), var(--shadow-pop);
   }
 
   .close {
     padding: var(--space-6);
   }
+
+  .close > p:first-of-type {
+    max-width: 44rem;
+  }
 }
 
 @media (min-width: 1024px) {
   .hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
-    column-gap: var(--space-6);
-    align-items: center;
-    padding-block: var(--space-4) var(--space-8);
-  }
-
-  .eyebrow,
-  .headline,
-  .sub,
-  .formBlock {
-    grid-column: 1;
-  }
-
-  .hero > :last-child {
-    grid-column: 2;
-    grid-row: 1 / span 4;
+    padding-block: var(--space-5) var(--space-8);
   }
 
   .grid {

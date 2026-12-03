@@ -8,7 +8,9 @@
 .micro {
   display: flex;
   align-items: flex-start;
+  justify-content: center;
   gap: 0.4rem;
+  text-align: center;
   color: var(--color-muted);
   font-size: 0.875rem;
   line-height: 1.4;

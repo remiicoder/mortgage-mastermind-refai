@@ -47,15 +47,17 @@ export default function LandingPage() {
             <ul className={styles.pains}>
               {LANDING.problem.items.map((item) => (
                 <li key={item.text || item.before}>
-                  {item.emphasis ? (
-                    <>
-                      {item.before}
-                      <em>{item.emphasis}</em>
-                      {item.after}
-                    </>
-                  ) : (
-                    item.text
-                  )}
+                  <span>
+                    {item.emphasis ? (
+                      <>
+                        {item.before}
+                        <em>{item.emphasis}</em>
+                        {item.after}
+                      </>
+                    ) : (
+                      item.text
+                    )}
+                  </span>
                 </li>
               ))}
             </ul>
